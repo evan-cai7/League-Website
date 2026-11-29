@@ -19,7 +19,7 @@ The user will enter their champion as well as the enemies along with their KDA. 
 
 Requires Python 3.9 or newer.
 
-...bash
+```bash
 git clone https://github.com/evan-cai7/League-Website.git
 cd League-Website
 
@@ -28,7 +28,7 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
 
 uvicorn app.main:app --reload
-...
+```
 
 Then open http://127.0.0.1:8000/build in a browser. The first page load fetches data from Riot, so it takes a moment (about 0.1 s after that).
 
