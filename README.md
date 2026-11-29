@@ -52,11 +52,11 @@ External Tools
 
 Planned Features
 
-- Lane Matchup and Team Matchup combined
-- Own damage type consideration (Completed)
-- Build order
-- Anti CC/Healing items
-- Match Auto-fill
+- [ ] Lane Matchup and Team Matchup combined
+- [x] Own damage type consideration 
+- [ ] Build order
+- [ ] Anti CC/Healing items
+- [ ] Match Auto-fill
 
 ## Author
 
