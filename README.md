@@ -15,6 +15,24 @@ The user will enter their champion as well as the enemies along with their KDA. 
 - Builds a threat profile of your lane matchup based on damage type, who is more ahead, attack range, and burst/tank
 - Ranks Legendary Items against both profiles and splits into paths based on who ends up being more fed later on
 
+## Setup
+
+Requires Python 3.9 or newer.
+
+bash
+git clone https://github.com/evan-cai7/League-Website.git
+cd League-Website
+
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+python -m pip install -r requirements.txt
+
+uvicorn app.main:app --reload
+
+Then open http://127.0.0.1:8000/build in a browser. The first page load fetches data from Riot, so it takes a moment (about 0.1 s after that).
+
+Other pages: http://127.0.0.1:8000/ lists the items the app has loaded.
+
 ## Tech Stack
 
 Languages
@@ -34,7 +52,7 @@ External Tools
 Planned Features
 
 - Lane Matchup and Team Matchup combined
-- Own damage type consideration
+- Own damage type consideration (Completed)
 - Build order
 - Anti CC/Healing items
 - Match Auto-fill
