@@ -52,8 +52,8 @@ External Tools
 
 Planned Features
 
-- [ ] Lane Matchup and Team Matchup combined
 - [x] Own damage type consideration 
+- [ ] Lane Matchup and Team Matchup combined
 - [ ] Build order
 - [ ] Anti CC/Healing items
 - [ ] Match Auto-fill
